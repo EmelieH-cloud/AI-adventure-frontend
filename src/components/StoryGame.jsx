@@ -53,11 +53,11 @@ function StoryGame({story, onNewStory}) {
                 {isEnding ?
                     <div className="story-ending">
                         <h3>{isWinningEnding ? "Congratulations" : "The End"}</h3>
-                        {isWinningEnding ? "You reached a winning ending" : "Your adventure has ended."}
+                        {isWinningEnding ? "You won!" : "Sorry, your adventure has ended."}
                     </div>
                     :
                     <div className="story-options">
-                        <h3>What will you do?</h3>
+                        <h3>Choose an action:</h3>
                         <div className="options-list">
                             {options.map((option, index) => {
                                 return <button

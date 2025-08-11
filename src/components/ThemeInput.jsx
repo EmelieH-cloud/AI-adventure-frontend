@@ -16,8 +16,8 @@ function ThemeInput({onSubmit}) {
     }
 
     return <div className="theme-input-container">
-        <h2>Generate Your Adventure</h2>
-        <p>Enter a theme for your interactive story</p>
+        <h2>AI-adventure Generator</h2>
+        <p>Enter a theme:</p>
 
         <form onSubmit={handleSubmit}>
             <div className="input-group">

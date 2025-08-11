@@ -8,7 +8,7 @@ function App() {
     <Router>
       <div className="app-container">
         <header>
-          <h1>Interactive Story Generator</h1>
+          <h1>AI-Adventure Generator</h1>
         </header>
         <main>
           <Routes>
